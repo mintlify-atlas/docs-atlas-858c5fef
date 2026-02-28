@@ -1,0 +1,182 @@
+{
+  "projectType": "sdk-library",
+  "projectName": "III SDK",
+  "projectDescription": "Multi-language SDK for building distributed applications with WebSocket-based function orchestration",
+  "theme": "palm",
+  "primaryColor": "#6366F1",
+  "lightColor": "#818CF8",
+  "darkColor": "#4F46E5",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/architecture",
+              "concepts/functions",
+              "concepts/triggers",
+              "concepts/channels",
+              "concepts/streaming"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/error-handling",
+              "guides/reconnection",
+              "guides/custom-triggers",
+              "guides/observability",
+              "guides/context-logging"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Node.js",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "nodejs/installation",
+              "nodejs/quickstart"
+            ]
+          },
+          {
+            "group": "Core APIs",
+            "pages": [
+              "nodejs/api/client",
+              "nodejs/api/functions",
+              "nodejs/api/triggers",
+              "nodejs/api/invocation"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": [
+              "nodejs/api/channels",
+              "nodejs/api/streaming",
+              "nodejs/api/telemetry",
+              "nodejs/api/context"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Python",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "python/installation",
+              "python/quickstart"
+            ]
+          },
+          {
+            "group": "Core APIs",
+            "pages": [
+              "python/api/client",
+              "python/api/functions",
+              "python/api/triggers",
+              "python/api/invocation"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": [
+              "python/api/channels",
+              "python/api/streaming",
+              "python/api/telemetry",
+              "python/api/context"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Rust",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "rust/installation",
+              "rust/quickstart"
+            ]
+          },
+          {
+            "group": "Core APIs",
+            "pages": [
+              "rust/api/client",
+              "rust/api/functions",
+              "rust/api/triggers",
+              "rust/api/invocation"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": [
+              "rust/api/channels",
+              "rust/api/streaming",
+              "rust/api/telemetry",
+              "rust/api/context"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Types & Interfaces",
+            "pages": [
+              "api/types/function-info",
+              "api/types/trigger-config",
+              "api/types/api-request-response",
+              "api/types/channel-types"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "api/config/init-options",
+              "api/config/reconnection",
+              "api/config/otel-config"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Multi-language SDK support (Node.js, Python, Rust)",
+    "WebSocket-based function orchestration",
+    "Function registration and invocation",
+    "Trigger management (HTTP, events, schedules)",
+    "Custom trigger type creation",
+    "Bidirectional streaming channels",
+    "Context-aware logging",
+    "OpenTelemetry integration",
+    "Automatic reconnection"
+  ],
+  "publicApiSurface": [
+    "III (main client class)",
+    "registerFunction",
+    "call / callVoid",
+    "registerTrigger",
+    "registerTriggerType",
+    "ChannelWriter / ChannelReader",
+    "Stream (IStream interface)",
+    "Logger",
+    "Context / getContext / withContext",
+    "init / initOtel / shutdownOtel",
+    "getTracer / getMeter"
+  ]
+}
