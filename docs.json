@@ -1,122 +1,170 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
-  "name": "Mint Starter Kit",
+  "name": "III SDK",
+  "theme": "palm",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#6366F1",
+    "light": "#818CF8",
+    "dark": "#4F46E5"
   },
-  "favicon": "/favicon.svg",
+  "navbar": {
+    "primary": {
+      "type": "github",
+      "href": "https://github.com/iii-hq/sdk"
+    }
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/iii-hq/sdk"
+    }
+  },
   "navigation": {
     "tabs": [
       {
-        "tab": "Guides",
+        "tab": "Documentation",
         "groups": [
           {
-            "group": "Getting started",
+            "group": "Get Started",
             "pages": [
-              "index",
+              "introduction",
               "quickstart",
-              "development"
+              "installation"
             ]
           },
           {
-            "group": "Customization",
+            "group": "Core Concepts",
             "pages": [
-              "essentials/settings",
-              "essentials/navigation"
+              "concepts/architecture",
+              "concepts/functions",
+              "concepts/triggers",
+              "concepts/channels",
+              "concepts/streaming"
             ]
           },
           {
-            "group": "Writing content",
+            "group": "Guides",
             "pages": [
-              "essentials/markdown",
-              "essentials/code",
-              "essentials/images",
-              "essentials/reusable-snippets"
-            ]
-          },
-          {
-            "group": "AI tools",
-            "pages": [
-              "ai-tools/cursor",
-              "ai-tools/claude-code",
-              "ai-tools/windsurf"
+              "guides/error-handling",
+              "guides/reconnection",
+              "guides/custom-triggers",
+              "guides/observability",
+              "guides/context-logging"
             ]
           }
         ]
       },
       {
-        "tab": "API reference",
+        "tab": "Node.js",
         "groups": [
           {
-            "group": "API documentation",
+            "group": "Getting Started",
             "pages": [
-              "api-reference/introduction"
+              "nodejs/installation",
+              "nodejs/quickstart"
             ]
           },
           {
-            "group": "Endpoint examples",
+            "group": "Core APIs",
             "pages": [
-              "api-reference/endpoint/get",
-              "api-reference/endpoint/create",
-              "api-reference/endpoint/delete",
-              "api-reference/endpoint/webhook"
+              "nodejs/api/client",
+              "nodejs/api/functions",
+              "nodejs/api/triggers",
+              "nodejs/api/invocation"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": [
+              "nodejs/api/channels",
+              "nodejs/api/streaming",
+              "nodejs/api/telemetry",
+              "nodejs/api/context"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Python",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "python/installation",
+              "python/quickstart"
+            ]
+          },
+          {
+            "group": "Core APIs",
+            "pages": [
+              "python/api/client",
+              "python/api/functions",
+              "python/api/triggers",
+              "python/api/invocation"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": [
+              "python/api/channels",
+              "python/api/streaming",
+              "python/api/telemetry",
+              "python/api/context"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Rust",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "rust/installation",
+              "rust/quickstart"
+            ]
+          },
+          {
+            "group": "Core APIs",
+            "pages": [
+              "rust/api/client",
+              "rust/api/functions",
+              "rust/api/triggers",
+              "rust/api/invocation"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": [
+              "rust/api/channels",
+              "rust/api/streaming",
+              "rust/api/telemetry",
+              "rust/api/context"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Types & Interfaces",
+            "pages": [
+              "api/types/function-info",
+              "api/types/trigger-config",
+              "api/types/api-request-response",
+              "api/types/channel-types"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "api/config/init-options",
+              "api/config/reconnection",
+              "api/config/otel-config"
             ]
           }
         ]
       }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
-  },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
-  },
-  "navbar": {
-    "links": [
-      {
-        "label": "Support",
-        "href": "mailto:hi@mintlify.com"
-      }
-    ],
-    "primary": {
-      "type": "button",
-      "label": "Dashboard",
-      "href": "https://dashboard.mintlify.com"
-    }
-  },
-  "contextual": {
-    "options": [
-     "copy",
-     "view",
-     "chatgpt",
-     "claude",
-     "perplexity",
-     "mcp",
-     "cursor",
-     "vscode"
-   ]
-  },
-  "footer": {
-    "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
-    }
+    ]
   }
 }
